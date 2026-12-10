@@ -21,8 +21,12 @@ else:
     print("ODD")
 ```
 ## Output
+
 ```
 Enter a number: 7
 ODD
 ```
+
+![Question-1 Output](Screenshots/Question-1.png)
+
 ## Result

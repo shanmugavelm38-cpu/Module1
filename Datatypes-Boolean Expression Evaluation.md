@@ -28,10 +28,14 @@ print("d:", d)
 ```
 
 ## Output
+
 ```
 a is False
 b is True
 c: 2
 d: 9
 ```
+
+![Question-2 Output](Screenshots/Question-2.png)
+
 ## Result

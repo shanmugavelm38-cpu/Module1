@@ -13,8 +13,12 @@ print('T')
 print('a')
 ```
 ## Output
+
 ```
 T
 a
 ```
+
+![Question-3 Output](Screenshots/Question-3.png)
+
 ## Result
